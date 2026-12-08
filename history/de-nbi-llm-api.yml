@@ -1,7 +1,7 @@
 url: https://$DENBI_LLM_API/health/liveness/
 status: up
 code: 200
-responseTime: 1430
-lastUpdated: 2026-12-07T03:59:42.478Z
+responseTime: 1673
+lastUpdated: 2026-12-08T08:00:26.981Z
 startTime: 2026-02-09T12:18:11.070Z
 generator: Upptime <https://github.com/upptime/upptime>
